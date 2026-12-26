@@ -1,4 +1,14 @@
-# setup http proxy
+# setup bridge network "proxy"
+- shared network for Caddy reverse proxy
+```bash
+docker network create proxy
+```
+## run
+```bash
+docker compose up -d
+```
+
+# setup Caddy reverse proxy
 ## docker-compose.yaml
 ```yaml
 services:
